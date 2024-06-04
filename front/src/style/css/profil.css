@@ -1,0 +1,8 @@
+.accueil svg, .accueil path {
+  fill: white;
+  width: 2em;
+  height: 2em;
+  position: absolute;
+  top: 1em;
+  right: 1em;
+}

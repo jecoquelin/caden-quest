@@ -1,0 +1,10 @@
+@import 'global';
+
+.popup.popup-inscription .popup-conteneur {
+    height: 40vh;
+    min-height: 500px;
+    @include max767 {
+        height: initial;
+        min-height: initial;
+    }
+}
