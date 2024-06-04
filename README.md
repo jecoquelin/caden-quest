@@ -15,8 +15,6 @@ AC31.02 | Faire évoluer une application existante <br>
 AC31.03 | Intégrer des solutions dans un environnement de production <br>
 AC36.03 | Guider la conduite du changement informatique au sein d’une organisation
 
-## Langage et Framework 
-  * Python
 
 # Structure du projet
 ## app
